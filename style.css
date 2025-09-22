@@ -1,0 +1,343 @@
+/*
+	** 본인이 그리고 싶은 것을 자유롭게 그려주시면 됩니다.
+	애니메이션은 5가지 이상 만들어서 적용해주세요.
+
+	1. background색을 원하는 색으로 넣어주세요.
+
+	2. 새의 몸통을 원하는대로 꾸며주세요.
+	- 센터정렬하면서 중앙보다 살짝 더 아래 위치하게 해주세요.
+
+	3. 새의 눈을 꾸며주세요.
+	- 가상클래스를 이용하여 눈물 혹은 선글라스 등의 장식도 만들어주세요.
+
+	4. 입을 만들어주세요.
+
+	5. 날개를 만들어주세요.
+
+	6. 가상클래스를 이용하여 꼬리를 만들어주세요.
+
+	7. 애니메이션을 마음껏 걸어주세요.
+
+*/
+
+body {
+	background-color: skyblue;
+	overflow: hidden;
+}
+
+.wave {
+	position: relative;
+}
+
+.wave1 {
+	background-color: rgb(71, 187, 223);
+	height: 1500px;
+	width: 30px;
+	border-radius: 40%;
+	top: 900px;
+	left: 700px;
+	position: absolute;
+	animation: wave 7s ease-out infinite alternate;
+}
+
+.wave2 {
+	background-color: rgb(71, 187, 223);
+	height: 1500px;
+	width: 30px;
+	border-radius: 40%;
+	top: 700px;
+	right: 600px;
+	position: absolute;
+	animation: wave 7s ease-out infinite alternate;
+}
+
+.wave3 {
+	background-color: rgb(71, 187, 223);
+	height: 800px;
+	width: 30px;
+	border-radius: 40%;
+	top: 0px;
+	right: 800px;
+	position: absolute;
+	animation: wave 7s ease-out infinite alternate;
+}
+
+.wave4 {
+	background-color: rgb(71, 187, 223);
+	height: 1000px;
+	width: 30px;
+	border-radius: 40%;
+	top: 200px;
+	left: 500px;
+	position: absolute;
+	animation: wave 7s ease-out infinite alternate;
+}
+
+.wave5 {
+	background-color: rgb(71, 187, 223);
+	height: 1500px;
+	width: 30px;
+	border-radius: 40%;
+	top: 200px;
+	left: 750px;
+	position: absolute;
+	animation: wave 7s ease-out infinite alternate;
+}
+
+.ottermom {
+	width: 500px;
+	height: 700px;
+	inset: 0;
+	margin: auto;
+	position: relative;
+	animation: ottermove 7s ease-out infinite alternate;
+	overflow: hidden;
+
+}
+
+.ottermom .tail {
+	width: 80px;
+	height: 200px;
+	border-radius: 100%;
+	background-color: #725946;
+	position: absolute;
+	top: 450px;
+	left: 210px;
+	animation: ottertail 2s ease-out infinite alternate;
+	transform-origin: 0 0;
+}
+
+.ottermom .arm1 {
+	width: 80px;
+	height: 160px;
+	border-radius: 100%;
+	background-color: #725946;
+	position: absolute;
+	top: 225px;
+	left: 135px;
+	rotate: 30deg;
+	animation: otterarm1 1s ease-out infinite alternate;
+	transform-origin: 10 10;
+}
+
+.ottermom .arm2 {
+	width: 70px;
+	height: 150px;
+	border-radius: 100%;
+	background-color: #725946;
+	position: absolute;
+	top: 225px;
+	right: 135px;
+	rotate: -30deg;
+	animation: otterarm2 1s ease-out infinite alternate;
+	transform-origin: 20 20;
+}
+
+.ottermom .body1 {
+	width: 200px;
+	height: 300px;
+	border-radius: 100%;
+	background-color: #b49168;
+	position: absolute;
+	top: 200px;
+	left: 150px;
+}
+
+.ottermom .body2 {
+	width: 150px;
+	height: 220px;
+	border-radius: 100%;
+	background-color: bisque;
+	position: absolute;
+	top: 220px;
+	left: 175px;
+}
+
+.ottermom .ear1 {
+	width: 40px;
+	height: 40px;
+	border-radius: 100%;
+	background-color: #725946;
+	position: absolute;
+	top: 100px;
+	left: 140px;
+}
+
+.ottermom .ear2 {
+	width: 40px;
+	height: 40px;
+	border-radius: 100%;
+	background-color: #725946;
+	position: absolute;
+	top: 100px;
+	right: 140px;
+}
+
+.ottermom .head {
+	width: 200px;
+	height: 180px;
+	border-radius: 100%;
+	background-color: bisque;
+	position: absolute;
+	top: 70px;
+	left: 150px;
+}
+
+.ottermom .leg1 {
+	width: 70px;
+	height: 100px;
+	border-radius: 100%;
+	background-color: #725946;
+	position: absolute;
+	top: 400px;
+	left: 120px;
+	animation: otterleg1 1s ease-out infinite alternate;
+}
+
+.ottermom .leg2 {
+	width: 70px;
+	height: 100px;
+	border-radius: 100%;
+	background-color: #725946;
+	position: absolute;
+	top: 400px;
+	right: 120px;
+	animation: otterleg2 1s ease-out infinite alternate;
+}
+
+.ottermom .face {
+	width: 200px;
+	height: 180px;
+	border-radius: 100%;
+	position: absolute;
+	top: 70px;
+	left: 150px;
+}
+
+.ottermom .face .nose {
+	width: 30px;
+	height: 20px;
+	border-radius: 100%;
+	background-color: black;
+	position: absolute;
+	left: 85px;
+	top: 100px;
+}
+
+.ottermom .face .eye1 {
+	width: 20px;
+	height: 20px;
+	background-color: black;
+	border-radius: 100%;
+	position: absolute;
+	left: 50px;
+	top: 70px;
+}
+
+.ottermom .face .eye1 .eyelight1{
+	width: 10px;
+	height: 10px;
+	background-color: white;
+	border-radius: 100%;
+}
+
+.ottermom .face .eye2 .eyelight2{
+	width: 10px;
+	height: 10px;
+	background-color: white;
+	border-radius: 100%;
+}
+
+.ottermom .face .eye2 {
+	width: 20px;
+	height: 20px;
+	background-color: black;
+	border-radius: 100%;
+	position: absolute;
+	right: 50px;
+	top: 70px;
+}
+
+.ottermom .face .face1 {
+	width: 40px;
+	height: 20px;
+	background-color: rgb(255, 179, 192);
+	border-radius: 100%;
+	position: absolute;
+	left: 20px;
+	top: 100px;
+}
+
+.ottermom .face .face2 {
+	width: 40px;
+	height: 20px;
+	background-color: rgb(255, 179, 192);
+	border-radius: 100%;
+	position: absolute;
+	right: 20px;
+	top: 100px;
+}
+
+@keyframes ottermove {
+	0% {
+		transform: translateY(-700px);
+	}
+	100% {
+		transform: translateY(1000px);
+	}
+}
+
+@keyframes ottertail {
+	0% {
+		transform: rotateZ(-20deg);
+	}
+	100% {
+		transform: rotateZ(20deg);
+	}
+}
+
+@keyframes otterarm1 {
+	0% {
+		rotate: 30deg;
+	}
+	100% {
+		rotate: 50deg;
+	}
+}
+
+@keyframes otterarm2 {
+	0% {
+		rotate: -30deg;
+	}
+	100% {
+		rotate: -50deg;
+	}
+}
+
+@keyframes otterleg1 {
+	0% {
+		rotate: 0deg;
+	}
+	100% {
+		rotate: -20deg;
+	}
+}
+
+@keyframes otterleg2 {
+	0% {
+		rotate: 0deg;
+	}
+	100% {
+		rotate: 20deg;
+	}
+}
+
+
+@keyframes wave {
+	0% {
+		transform: translateY(0px);
+	}
+	100% {
+		transform: translateY(-500px);
+	}
+}
